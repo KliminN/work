@@ -1,0 +1,108 @@
+---
+##Author
+author:
+  name: Климин Никита Денисович
+  email: 1132251128@pfur.ru
+  affiliation:
+    - name: Российский университет дружбы народов
+      country: Российская Федерация
+      postal-code: 117198
+      city: Москва
+      address: ул. Миклухо-Маклая, д. 6
+
+## Title
+title: "Лабораторная работа 8"
+subtitle: "Включение графики в LaTeX"
+license: "CC BY"
+---
+
+# Цель работы
+
+Изучение возможностей пакета TikZ для создания графических изображений.
+
+# Задание
+
+ООсвоить базовые приёмы работы с TikZ: подключение пакета, рисование линий и кривых, создание узлов с подписями и стилями, построение графиков функций, использование цветов, типов линий и подписей. 
+
+# Теоретическое введение
+
+TikZ — пакет для создания векторной графики в LaTeX.
+
+Основные элементы TikZ:
+
+- **Координаты** — декартовы \((x,y)\) и полярные \((угол:радиус)\).
+- **Линии** — команда `\draw`; прямое соединение, кривые `to[out=..., in=...]`.
+- **Стили** — опции в квадратных скобках: цвет, толщина, тип линии.
+- **Узлы** — текстовые подписи и фигуры: `\node[опции] (имя) at (x,y) {текст};`.
+- **Подписи на линиях** — `node[midway, above]{...}`.
+- **Графики функций** — `\draw plot (\x, {выражение});` с параметрами `domain` (интервал) и `samples` (число точек).
+
+# Выполнение лабораторной работы
+
+## Шаг 1. Подключение пакета graphicx
+
+Для работы с графикой был подключён пакет tikz
+
+## Шаг 2. Граф (рисунок 8.1)
+
+Был построен граф с шестью вершинами.
+
+```latex
+\begin{center}
+\begin{tikzpicture}[scale=1.6]
+
+  \node[circle, draw, fill=green, thick] (A) at (3, 5)  {A};
+  \node[circle, draw, double, thick]     (B) at (1, 4)  {B};
+  \node[circle, draw, fill=green, thick] (C) at (1, 2)  {C};
+  \node[circle, draw, double, thick]     (D) at (3, 0.5){D};
+  \node[circle, draw, fill=green, thick] (E) at (5, 2)  {E};
+  \node[circle, draw, double, thick]     (F) at (5, 4)  {F};
+
+  \draw[red, thick] (B) to[out=60, in=150]   (A);
+  \draw[red, thick] (A) to[out=20, in=100]   (E);
+  \draw[red, thick] (D) to[out=100, in=-120] (A);
+
+  \draw[cyan, thick] (B) to[out=-100, in=170] (C);
+  \draw[cyan, thick] (C) to[out=-20, in=200]  (D);
+
+  \draw[blue, dotted, thick] (B) -- (F) node[midway, above]{$6$};
+  \draw[blue, dotted, thick] (B) -- (D) node[midway, left]{$2$};
+  \draw[blue, dotted, thick] (F) -- (D) node[midway, right]{$4$};
+
+\end{tikzpicture}
+\end{center}
+```
+![Граф 1](image/1.png)
+
+## Шаг 3. Граф (рисунок 8.2)
+
+На втором рисунке построены оси координат с подписями, отмечено начало координат, построены кривые
+
+```latex
+\begin{center}
+\begin{tikzpicture}[scale=1.5]
+
+  \draw[gray, ->] (-2.2, 0) -- (2.6, 0) node[right]{$x$};
+  \draw[gray, ->] (0, -2.2) -- (0, 4.2) node[above]{$y$};
+  \fill (0,0) circle [radius=1pt];
+  \node[below left] at (0,0) {$O$};
+  \node[left]  at (0, 1) {$y = 1$};
+  \node[below] at (1, 0) {$x = 1$};
+  \draw[blue, thick, domain=-2:1.35, samples=120]
+       plot (\x, {exp(\x)}) node[above right]{$y = e^x$};
+  \draw[black, thick, domain=0.05:2.6, samples=120]
+       plot (\x, {ln(\x)}) node[above right]{$y = \ln(x)$};
+
+\end{tikzpicture}
+\end{center}
+```
+![Граф 2](image/2.png)
+
+# Выводы
+
+В ходе лабораторной работы были освоены базовые приёмы создания графики кодом в LaTeX с помощью пакета TikZ. 
+
+# Список литературы{.unnumbered}
+
+::: {#refs}
+:::
