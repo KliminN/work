@@ -1,0 +1,63 @@
+\documentclass{beamer}
+
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english,russian]{babel}
+
+\usetheme{Warsaw}
+\usecolortheme{beaver}
+
+\author{Никита}
+\title{Какой-то заголовок}
+\date{}
+
+\begin{document}
+
+% Слайд 1: титульный
+
+\begin{frame}
+    \titlepage
+\end{frame}
+
+% Слайд 2: блок без заголовка, пауза, блок с заголовком
+
+\begin{frame}{Два блока с паузами}
+    \begin{block}{}
+        У этого блока нет заголовка, потому что мы передали пустую группу.
+    \end{block}
+    \pause
+    \begin{block}{С заголовком}
+        А у этого блока есть обычный заголовок.
+    \end{block}
+\end{frame}
+
+% Слайд 3: паузы в enumerate
+
+\begin{frame}{Паузы в перечислении}
+    \begin{enumerate}
+        \item Элемент
+        \pause
+        \item Элемент
+        \pause
+        \item Элемент
+    \end{enumerate}
+\end{frame}
+
+% Слайд 4: \uncover с формулами, нумерация непрерывная
+
+\begin{frame}
+    \frametitle{Множества}
+    \alert{Множество} — это совокупность объектов.\uncover<2->{ Например:}
+    \[
+        \begin{split}
+            \uncover<3->{\mathbb{N}} \uncover<4->{= \{1,2,3,\ldots\}}
+            &\uncover<5->{ \qquad (\text{«натуральные числа»})\\}
+            \uncover<6->{\mathbb{Z}} \uncover<7->{= \{\ldots,-2,-1,0,1,2,\ldots \}}
+            &\uncover<8->{ \qquad (\text{«целые числа»})\\}
+            \uncover<9->{\mathbb{Q}} \uncover<10->{= \{p/q : p,q\in\mathbb{Z} \text{ и } q\neq 0\}}
+            &\uncover<11->{\qquad (\text{«рациональные числа»})\\}
+        \end{split}
+    \]
+\end{frame}
+
+\end{document}
