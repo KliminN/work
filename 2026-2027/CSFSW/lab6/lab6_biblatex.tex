@@ -1,0 +1,40 @@
+\documentclass[a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage[style=numeric]{biblatex} % numeric — числовые ссылки
+\addbibresource{learnlatex.bib}     % база литературы (с .bib!)
+\usepackage{hyperref}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+
+\begin{document}
+
+\section*{Пример из главы 6.4 (biblatex)}
+
+Измерения канала в низкотерагерцовом диапазоне для автомобильных
+сетей описаны в \autocite{Eckhardt2021}.
+
+Подход на основе O-RAN и MARL для выбора sidelink/инфраструктуры
+представлен в \autocite{Barbosa2024}.
+
+Маршрутизация mmWave V2X с цифровым двойником рассмотрена
+в \autocite{Roongpraiwan2024}.
+
+\section*{Упражнение 2. Новая запись и цитата}
+
+Добавлена новая запись \texttt{Roongpraiwan2024} и ссылка на неё:
+\textcite{Roongpraiwan2024}.
+
+\section*{Упражнение 3. Ссылка на несуществующую запись}
+
+Так выглядит ссылка на отсутствующий ключ: \autocite{NoSuchKey}.
+
+\section*{Упражнение 4. Числовые ссылки}
+
+С опцией \verb|style=numeric| ссылки стали числовыми:
+\autocite{Eckhardt2021,Barbosa2024,Roongpraiwan2024}.
+
+\printbibliography
+
+\end{document}

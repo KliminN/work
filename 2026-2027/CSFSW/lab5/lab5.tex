@@ -1,0 +1,100 @@
+\documentclass[a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{geometry}
+
+\begin{document}
+
+\section*{Простая таблица}
+
+\begin{tabular}{lll}
+Animal & Food & Size \\
+dog & meat & medium \\
+horse & hay & large \\
+frog & flies & small \\
+\end{tabular}
+
+\section*{Выравнивание l, c, r}
+
+% Все столбцы по левому краю (с рамками)
+\begin{tabular}{|l|l|l|}
+\hline
+Animal & Food & Size \\
+\hline
+dog & meat & medium \\
+\hline
+horse & hay & large \\
+\hline
+frog & flies & small \\
+\hline
+\end{tabular}
+
+\vspace{0.5cm}
+
+% Все столбцы по центру (с рамками)
+\begin{tabular}{|c|c|c|}
+\hline
+Animal & Food & Size \\
+\hline
+dog & meat & medium \\
+\hline
+horse & hay & large \\
+\hline
+frog & flies & small \\
+\hline
+\end{tabular}
+
+\vspace{0.5cm}
+
+% Все столбцы по правому краю (с рамками)
+\begin{tabular}{|r|r|r|}
+\hline
+Animal & Food & Size \\
+\hline
+dog & meat & medium \\
+\hline
+horse & hay & large \\
+\hline
+frog & flies & small \\
+\hline
+\end{tabular}
+
+\section*{Команда \textbackslash multicolumn}
+
+% Объединение двух столбцов в один (с полной сеткой)
+\begin{tabular}{|l|l|l|}
+\hline
+Animal & Food & Size \\
+\hline
+dog & meat & medium \\
+\hline
+horse & hay & large \\
+\hline
+frog & flies & small \\
+\hline
+fuath & \multicolumn{2}{c|}{unknown} \\
+\hline
+\end{tabular}
+
+\vspace{0.5cm}
+
+% Центрирование шапки через \multicolumn{1}{c|}{...} (с полной сеткой)
+\begin{tabular}{|l|l|l|}
+\hline
+\multicolumn{1}{|c|}{Animal} & \multicolumn{1}{c|}{Food} &
+\multicolumn{1}{c|}{Size} \\
+\hline
+dog & meat & medium \\
+\hline
+horse & hay & large \\
+\hline
+frog & flies & small \\
+\hline
+fuath & \multicolumn{2}{c|}{unknown} \\
+\hline
+\end{tabular}
+
+\end{document}

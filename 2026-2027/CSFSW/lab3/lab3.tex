@@ -1,0 +1,99 @@
+\documentclass[a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage{amsmath,amssymb,bm,mathtools} % математика
+\usepackage{geometry}
+
+\newcommand{\diff}{\mathop{}\!d} % дифференциал
+
+\begin{document}
+
+\section*{Inline и display-режимы}
+
+% Строковая (inline) формула — внутри текста
+Inline-формула: $y = mx + c$. Ещё одна: $5^{2}=3^{2}+4^{2}$.
+
+% Выключная (display) формула — отдельной строкой по центру
+Display-формула:
+\[
+y = mx + c
+\]
+
+\section*{Индексы и интегралы}
+
+% Нумерованное уравнение
+\begin{equation}
+\int_{-\infty}^{+\infty} e^{-x^2} \, dx
+\end{equation}
+
+\section*{Пакет amsmath: выравнивание и матрицы}
+
+% align* — выравнивание по амперсанду, без нумерации
+\begin{align*}
+Q_{n,0} &= 1 \\
+Q_{n,k} &= Q_{n-1,k}+Q_{n-1,k-1}+\binom{n}{k},
+\quad\text{для $n$, $k>0$.}
+\end{align*}
+
+% Матрицы: круглые и квадратные скобки
+\[
+\begin{pmatrix}
+a & b & c \\
+d & e & f
+\end{pmatrix}
+\quad
+\begin{bmatrix}
+a & b & c \\
+d & e & f
+\end{bmatrix}
+\]
+
+\section*{Окружения gather и multline}
+
+% gather — несколько строк без выравнивания
+\begin{gather}
+P(x)=ax^{5}+bx^{4}+cx^{3}+dx^{2}+ex +f\\
+x^2+x=10
+\end{gather}
+
+% multline* — одна длинная формула на несколько строк
+\begin{multline*}
+(a+b+c+d)x^{5}+(b+c+d+e)x^{4} \\
++(c+d+e+f)x^{3}+(d+e+f+a)x^{2}+(e+f+a+b)x\\
++ (f+a+b+c)
+\end{multline*}
+
+\section*{Выравнивание по парам столбцов}
+
+% Несколько уравнений в ряд, каждое выровнено по своему знаку =
+\begin{align*}
+a &= b+1 & c &= d+2 & e &= f+3 \\
+r &= s^{2} & t &=u^{3} & v &= w^{4}
+\end{align*}
+
+\section*{Упражнение 1: inline против display}
+
+% Один и тот же интеграл в строке и отдельной строкой
+Inline: $\int_{-\infty}^{+\infty} e^{-x^2} \, dx$ в строке.
+
+Display:
+\[
+\int_{-\infty}^{+\infty} e^{-x^2} \, dx
+\]
+
+% Вывод: inline сжимает формулу по вертикали, display центрирует.
+
+\section*{Греческие буквы}
+
+% Строчные греческие буквы
+\[
+\gamma \delta \lambda \pi \omega
+\]
+
+% Прописные греческие буквы
+\[
+\Gamma \Delta \Lambda \Pi \Omega
+\]
+
+\end{document}

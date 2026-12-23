@@ -1,0 +1,39 @@
+\documentclass[a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage[numbers]{natbib} % numbers — числовые ссылки (упражнение 4)
+\usepackage{hyperref}        % кликабельные ссылки/DOI (раздел 6.7)
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+
+\begin{document}
+
+\section*{Пример из главы 6.3 (natbib)}
+
+Измерения канала в низкотерагерцовом диапазоне для автомобильных
+сетей описаны в \citet{Eckhardt2021}.
+
+Подход на основе O-RAN и MARL для выбора sidelink/инфраструктуры
+представлен в \citet{Barbosa2024}.
+
+Маршрутизация mmWave V2X с цифровым двойником рассмотрена
+в \citet{Roongpraiwan2024}.
+
+\section*{Упражнение 2. Новая запись и цитата}
+
+Добавлена новая запись \texttt{Roongpraiwan2024} и ссылка на неё: \citet{Roongpraiwan2024}.
+
+\section*{Упражнение 3. Ссылка на несуществующую запись}
+
+Так выглядит ссылка на отсутствующий ключ: \citep{NoSuchKey}.
+
+\section*{Упражнение 4. Числовые ссылки}
+
+С опцией \verb|numbers| ссылки стали числовыми:
+\citep{Eckhardt2021,Barbosa2024,Roongpraiwan2024}.
+
+\bibliographystyle{plainnat}
+\bibliography{learnlatex}
+
+\end{document}

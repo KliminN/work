@@ -1,0 +1,165 @@
+---
+title: "Лабораторная работа 5"
+subtitle: "Таблицы в LaTeX"
+author: "Климин Никита Денисович"
+institute: "Российский университет дружбы народов"
+format: revealjs
+theme: white
+transition: fade
+fontsize: 20pt
+lang: ru
+mainfont: "Times New Roman"
+---
+
+# Цель работы
+
+Изучение возможностей LaTeX по созданию таблиц.
+
+# Задание
+
+Освоить базовые приёмы работы с таблицами в LaTeX: создание простой таблицы, выравнивание столбцов (`l`, `c`, `r`), объединение ячеек через
+
+# Теоретическое введение
+
+Таблицы в LaTeX создаются с помощью окружения `tabular`. В обязательном аргументе задаётся количество столбцов и их выравнивание:
+
+- `l` — по левому краю;
+- `c` — по центру;
+- `r` — по правому краю;
+- `p{ширина}` — столбец фиксированной ширины с переносом текста.
+
+Столбцы разделяются амперсандом `&`, строки — командой `\\`. Горизонтальные линии задаются командой `\hline`, вертикальные — символом `|` в преамбуле таблицы.
+
+# Выполнение лабораторной работы
+
+## Шаг 1. Простая таблица
+
+Создана базовая таблица с тремя столбцами, выровненными по левому краю, без рамок.
+
+```latex
+\section*{Простая таблица}
+
+\begin{tabular}{lll}
+Animal & Food & Size \\
+dog & meat & medium \\
+horse & hay & large \\
+frog & flies & small \\
+\end{tabular}
+```
+
+---
+
+![Простая таблица](image/1.png)
+
+## Шаг 2. Выравнивание l, c, r
+
+Одна и та же таблица набрана с тремя разными выравниваниями столбцов.
+
+```latex
+\section*{Выравнивание l, c, r}
+
+% Все столбцы по левому краю (с рамками)
+\begin{tabular}{|l|l|l|}
+\hline
+Animal & Food & Size \\
+\hline
+dog & meat & medium \\
+\hline
+horse & hay & large \\
+\hline
+frog & flies & small \\
+\hline
+\end{tabular}
+
+\vspace{0.5cm}
+
+---
+
+% Все столбцы по центру (с рамками)
+\begin{tabular}{|c|c|c|}
+\hline
+Animal & Food & Size \\
+\hline
+dog & meat & medium \\
+\hline
+horse & hay & large \\
+\hline
+frog & flies & small \\
+\hline
+\end{tabular}
+
+\vspace{0.5cm}
+
+---
+
+% Все столбцы по правому краю (с рамками)
+\begin{tabular}{|r|r|r|}
+\hline
+Animal & Food & Size \\
+\hline
+dog & meat & medium \\
+\hline
+horse & hay & large \\
+\hline
+frog & flies & small \\
+\hline
+\end{tabular}
+```
+
+![Выравнивание l, c, r](image/2.png)
+
+---
+
+## Шаг 3. Объединение ячеек через multicolumn
+
+Объединяющая несколько столбцов в один.
+
+```latex
+% Объединение двух столбцов в один (с полной сеткой)
+\begin{tabular}{|l|l|l|}
+\hline
+Animal & Food & Size \\
+\hline
+dog & meat & medium \\
+\hline
+horse & hay & large \\
+\hline
+frog & flies & small \\
+\hline
+fuath & \multicolumn{2}{c|}{unknown} \\
+\hline
+\end{tabular}
+
+\vspace{0.5cm}
+
+---
+
+% Центрирование шапки через \multicolumn{1}{c|}{...} (с полной сеткой)
+\begin{tabular}{|l|l|l|}
+\hline
+\multicolumn{1}{|c|}{Animal} & \multicolumn{1}{c|}{Food} &
+\multicolumn{1}{c|}{Size} \\
+\hline
+dog & meat & medium \\
+\hline
+horse & hay & large \\
+\hline
+frog & flies & small \\
+\hline
+fuath & \multicolumn{2}{c|}{unknown} \\
+\hline
+\end{tabular}
+```
+
+---
+
+![Объединение ячеек](image/3.png)
+
+
+# Выводы
+
+В ходе лабораторной работы были освоены базовые приёмы создания таблиц в LaTeX: окружение tabular, выравнивание столбцов l, c, r, объединение ячеек через multicolumn с сохранением рамок.
+
+# Список литературы{.unnumbered}
+
+Кулябов Д. С., Королькова А. В., Ермолаева А. М. Practical scientific writing : учебное пособие. — М. : РУДН, 2024.

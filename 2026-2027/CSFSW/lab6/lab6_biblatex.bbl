@@ -1,0 +1,141 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nty/global//global/global/global}
+    \entry{Barbosa2024}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=e5c118a791dc7c63d10592420a94df6c}{%
+           family={Barbosa},
+           familyi={B\bibinitperiod},
+           given={Maria},
+           giveni={M\bibinitperiod}}}%
+        {{hash=58628ca250a7fe6814fd7bdca4b5cf14}{%
+           family={Dias},
+           familyi={D\bibinitperiod},
+           given={Kelvin\bibnamedelima Lopes},
+           giveni={K\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+      }
+      \strng{namehash}{70ac59a3f2ca94d8cb91ceb47d969c0c}
+      \strng{fullhash}{70ac59a3f2ca94d8cb91ceb47d969c0c}
+      \strng{fullhashraw}{70ac59a3f2ca94d8cb91ceb47d969c0c}
+      \strng{bibnamehash}{70ac59a3f2ca94d8cb91ceb47d969c0c}
+      \strng{authorbibnamehash}{70ac59a3f2ca94d8cb91ceb47d969c0c}
+      \strng{authornamehash}{70ac59a3f2ca94d8cb91ceb47d969c0c}
+      \strng{authorfullhash}{70ac59a3f2ca94d8cb91ceb47d969c0c}
+      \strng{authorfullhashraw}{70ac59a3f2ca94d8cb91ceb47d969c0c}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE}
+      \field{title}{An {O-RAN}-Assisted {MARL} Approach for Dynamic Sidelink and Infrastructure Selection in {V2X} Communications}
+      \field{year}{2024}
+    \endentry
+    \entry{Eckhardt2021}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=38da8f85336b63428bdc32a64a42cad8}{%
+           family={Eckhardt},
+           familyi={E\bibinitperiod},
+           given={Johannes\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=ec6f9008968cc67beaed17941c9fc776}{%
+           family={Petrov},
+           familyi={P\bibinitperiod},
+           given={Vitaly},
+           giveni={V\bibinitperiod}}}%
+        {{hash=89c5e3f2d528dc0f44581ee531f02426}{%
+           family={Moltchanov},
+           familyi={M\bibinitperiod},
+           given={Dmitri},
+           giveni={D\bibinitperiod}}}%
+        {{hash=1b1c95790f3403d472ac8a4befa0eb49}{%
+           family={Koucheryavy},
+           familyi={K\bibinitperiod},
+           given={Yevgeni},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=bac25dcf67b85d10d0df786d05aa2721}{%
+           family={Kürner},
+           familyi={K\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{07132abb1002fa903d3680fc42ab03b5}
+      \strng{fullhash}{0821fe5cca0415d91be35f343cd2ac33}
+      \strng{fullhashraw}{0821fe5cca0415d91be35f343cd2ac33}
+      \strng{bibnamehash}{07132abb1002fa903d3680fc42ab03b5}
+      \strng{authorbibnamehash}{07132abb1002fa903d3680fc42ab03b5}
+      \strng{authornamehash}{07132abb1002fa903d3680fc42ab03b5}
+      \strng{authorfullhash}{0821fe5cca0415d91be35f343cd2ac33}
+      \strng{authorfullhashraw}{0821fe5cca0415d91be35f343cd2ac33}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE}
+      \field{title}{Channel Measurements and Modeling for Low-Terahertz Band Vehicular Communications}
+      \field{year}{2021}
+      \verb{doi}
+      \verb 10.1109/JSAC.2021.3071843
+      \endverb
+    \endentry
+    \entry{Roongpraiwan2024}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=d90eec73a7723733571189d05cc3cb13}{%
+           family={Roongpraiwan},
+           familyi={R\bibinitperiod},
+           given={Supat},
+           giveni={S\bibinitperiod}}}%
+        {{hash=a5d7613572a59b2c7b521892c45f7123}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Zongdian},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=fe5435f0fc61cb65658815c3b6163c49}{%
+           family={Yu},
+           familyi={Y\bibinitperiod},
+           given={Tao},
+           giveni={T\bibinitperiod}}}%
+        {{hash=6e8ce80bce637486b0793926b2b69d51}{%
+           family={Sakaguchi},
+           familyi={S\bibinitperiod},
+           given={Kei},
+           giveni={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{4762484272090cddbacb954f1469a90d}
+      \strng{fullhash}{90ff638162d4c36adf0b9737e55b8ad9}
+      \strng{fullhashraw}{90ff638162d4c36adf0b9737e55b8ad9}
+      \strng{bibnamehash}{4762484272090cddbacb954f1469a90d}
+      \strng{authorbibnamehash}{4762484272090cddbacb954f1469a90d}
+      \strng{authornamehash}{4762484272090cddbacb954f1469a90d}
+      \strng{authorfullhash}{90ff638162d4c36adf0b9737e55b8ad9}
+      \strng{authorfullhashraw}{90ff638162d4c36adf0b9737e55b8ad9}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE}
+      \field{title}{Digital Twin-Enabled Blockage-Aware Dynamic {mmWave} Multi-Hop {V2X} Communication}
+      \field{year}{2024}
+    \endentry
+  \enddatalist
+  \missing{NoSuchKey}
+\endrefsection
+\endinput
+

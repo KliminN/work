@@ -1,0 +1,157 @@
+---
+title: "Лабораторная работа 6"
+subtitle: "Работа с библиографией в LaTeX"
+author: "Климин Никита Денисович"
+institute: "Российский университет дружбы народов"
+format: revealjs
+theme: white
+transition: fade
+fontsize: 20pt
+lang: ru
+mainfont: "Times New Roman"
+---
+
+# Цель работы
+
+Изучение способов работы с библиографией в LaTeX, создание базы данных `.bib`, использование пакетов `natbib` и `biblatex`
+
+# Задание
+
+Освоить базовые приёмы работы с библиографией, создание файла `.bib`, подключение базы, цитирование через `natbib` и `biblatex`, сравнение двух подходов.
+
+# Теоретическое введение
+
+Библиографические данные хранятся в файле с расширением `.bib` (база BibTeX).
+
+Для вставки литературы в документ есть два основных подхода:
+
+- **natbib + BibTeX** — команды `\citet`, `\citep`, база подключается `\bibliography{имя}`.
+- **biblatex + Biber** — команды `\autocite`, `\parencite`, `\textcite`, база подключается `\addbibresource{имя.bib}`, список выводится `\printbibliography`.
+
+# Выполнение лабораторной работы
+
+## Шаг 1. Создание базы литературы
+
+Создан файл `learnlatex.bib` с тремя статьями по автомобильным сетям V2X:
+
+```latex
+@article{Eckhardt2021,
+  author  = {Eckhardt, Johannes M. and Petrov, Vitaly and Moltchanov, Dmitri
+             and Koucheryavy, Yevgeni and K{\"u}rner, Thomas},
+  title   = {Channel Measurements and Modeling for Low-Terahertz Band
+             Vehicular Communications},
+  journal = {IEEE},
+  year    = {2021},
+  doi     = {10.1109/JSAC.2021.3071843},
+}
+
+@article{Barbosa2024,
+  author  = {Barbosa, Maria and Dias, Kelvin Lopes},
+  title   = {An {O-RAN}-Assisted {MARL} Approach for Dynamic Sidelink and
+             Infrastructure Selection in {V2X} Communications},
+  journal = {IEEE},
+  year    = {2024},
+}
+
+@article{Roongpraiwan2024,
+  author  = {Roongpraiwan, Supat and Li, Zongdian and Yu, Tao and
+             Sakaguchi, Kei},
+  title   = {Digital Twin-Enabled Blockage-Aware Dynamic {mmWave} Multi-Hop
+             {V2X} Communication},
+  journal = {IEEE},
+  year    = {2024},
+}
+```
+
+---
+
+
+## Шаг 2. Пример с natbib
+
+Создан файл lab6_natbib.tex. Подключены natbib
+
+```latex
+\begin{document}
+
+\section*{Пример из главы 6.3 (natbib)}
+
+Измерения канала в низкотерагерцовом диапазоне для автомобильных
+сетей описаны в \citet{Eckhardt2021}.
+
+Подход на основе O-RAN и MARL для выбора sidelink/инфраструктуры
+представлен в \citet{Barbosa2024}.
+
+Маршрутизация mmWave V2X с цифровым двойником рассмотрена
+в \citet{Roongpraiwan2024}.
+
+\section*{Упражнение 2. Новая запись и цитата}
+
+Добавлена новая запись \texttt{Roongpraiwan2024} и ссылка на неё: \citet{Roongpraiwan2024}.
+
+\section*{Упражнение 3. Ссылка на несуществующую запись}
+
+Так выглядит ссылка на отсутствующий ключ: \citep{NoSuchKey}.
+
+\section*{Упражнение 4. Числовые ссылки}
+
+С опцией \verb|numbers| ссылки стали числовыми:
+\citep{Eckhardt2021,Barbosa2024,Roongpraiwan2024}.
+
+\bibliographystyle{plainnat}
+\bibliography{learnlatex}
+
+\end{document}
+```
+
+---
+
+![Пример с natbib](image/1.png)
+
+## Шаг 3. Пример с biblatex
+
+Создан файл lab6_biblatex.tex. Подключён biblatex
+
+```latex
+\begin{document}
+
+\section*{Пример из главы 6.4 (biblatex)}
+
+Измерения канала в низкотерагерцовом диапазоне для автомобильных
+сетей описаны в \autocite{Eckhardt2021}.
+
+Подход на основе O-RAN и MARL для выбора sidelink/инфраструктуры
+представлен в \autocite{Barbosa2024}.
+
+Маршрутизация mmWave V2X с цифровым двойником рассмотрена
+в \autocite{Roongpraiwan2024}.
+
+\section*{Упражнение 2. Новая запись и цитата}
+
+Добавлена новая запись \texttt{Roongpraiwan2024} и ссылка на неё:
+\textcite{Roongpraiwan2024}.
+
+\section*{Упражнение 3. Ссылка на несуществующую запись}
+
+Так выглядит ссылка на отсутствующий ключ: \autocite{NoSuchKey}.
+
+\section*{Упражнение 4. Числовые ссылки}
+
+С опцией \verb|style=numeric| ссылки стали числовыми:
+\autocite{Eckhardt2021,Barbosa2024,Roongpraiwan2024}.
+
+\printbibliography
+
+\end{document}
+```
+
+---
+
+![Пример с biblatex](image/2.png)
+
+# Выводы
+
+В ходе лабораторной работы были освоены два подхода к работе с библиографией в LaTeX на примере трёх статей по автомобильным сетям V2X
+
+# Список литературы{.unnumbered}
+
+Кулябов Д. С., Королькова А. В., Ермолаева А. М. Practical scientific writing : учебное пособие. — М. : РУДН, 2024.

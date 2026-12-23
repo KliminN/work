@@ -1,0 +1,30 @@
+\begin{thebibliography}{3}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Barbosa and Dias(2024)]{Barbosa2024}
+Maria Barbosa and Kelvin~Lopes Dias.
+\newblock An {O-RAN}-assisted {MARL} approach for dynamic sidelink and
+  infrastructure selection in {V2X} communications.
+\newblock \emph{IEEE}, 2024.
+
+\bibitem[Eckhardt et~al.(2021)Eckhardt, Petrov, Moltchanov, Koucheryavy, and
+  K{\"u}rner]{Eckhardt2021}
+Johannes~M. Eckhardt, Vitaly Petrov, Dmitri Moltchanov, Yevgeni Koucheryavy,
+  and Thomas K{\"u}rner.
+\newblock Channel measurements and modeling for low-terahertz band vehicular
+  communications.
+\newblock \emph{IEEE}, 2021.
+\newblock \doi{10.1109/JSAC.2021.3071843}.
+
+\bibitem[Roongpraiwan et~al.(2024)Roongpraiwan, Li, Yu, and
+  Sakaguchi]{Roongpraiwan2024}
+Supat Roongpraiwan, Zongdian Li, Tao Yu, and Kei Sakaguchi.
+\newblock Digital twin-enabled blockage-aware dynamic {mmWave} multi-hop {V2X}
+  communication.
+\newblock \emph{IEEE}, 2024.
+
+\end{thebibliography}

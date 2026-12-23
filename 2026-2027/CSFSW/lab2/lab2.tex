@@ -1,0 +1,21 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+
+\begin{document}
+
+%% Это комментарий в теле документа
+
+Это простой документ\footnote{со сноской}.
+Это новый абзац.
+
+Пример~жёсткого~пробела. %% жёсткий пробел, текст не разорвётся по строкам
+
+Спецсимволы (короткие команды): \{ \} \$ \% \& \# \_ %% экранирования спецсимволов
+
+Спецсимволы (длинные команды): \textbackslash{} \textasciicircum{} \textasciitilde{} %% Для \, ^, ~ коротких команд нет — используем длинные
+
+Длинные команды: \textbraceleft{} \textbraceright{} \textdollar{} \textunderscore{} %% Альтернативные длинные команды для текста
+
+\end{document}

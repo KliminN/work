@@ -1,12 +1,12 @@
 # Fdb version 4
-["pdflatex"] 1797884839.57481 "/home/ndklimin/work/2026-2027/CSFSW/lab7/lab7.tex" "lab7.pdf" "lab7" 1797884840.25408 0
+["pdflatex"] 1797975365.54841 "/home/ndklimin/work/2026-2027/CSFSW/lab7/lab7.tex" "lab7.pdf" "lab7" 1797975366.23872 0
   "/etc/texmf/web2c/texmf.cnf" 1760201764.43776 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/home/ndklimin/.texlive2023/texmf-var/fonts/tfm/lh/lh-t2a/lass0500.tfm" 1797882714.7282 3344 04cc4fceacac9c26311c189d8cf8dfa8 ""
   "/home/ndklimin/.texlive2023/texmf-var/fonts/tfm/lh/lh-t2a/lass0600.tfm" 1797882710.94203 3336 ffa077eca1169d40eee1410535cc0504 ""
   "/home/ndklimin/.texlive2023/texmf-var/fonts/tfm/lh/lh-t2a/lass0800.tfm" 1797882713.47365 3264 26b079dff50e667b3da4d5604970d303 ""
   "/home/ndklimin/.texlive2023/texmf-var/fonts/tfm/lh/lh-t2a/lass1095.tfm" 1797882709.62589 3332 7d553688e65d94749468cb72214713ce ""
   "/home/ndklimin/.texlive2023/texmf-var/fonts/tfm/lh/lh-t2a/lass1440.tfm" 1797882712.21293 3316 74d2bae6468930ee61fdea11798112e7 ""
-  "/home/ndklimin/work/2026-2027/CSFSW/lab7/lab7.tex" 1797884839.95534 1909 7aadb9559392271691836b19249adf78 ""
+  "/home/ndklimin/work/2026-2027/CSFSW/lab7/lab7.tex" 1797975364.69311 1909 7aadb9559392271691836b19249adf78 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm" 1246382020 988 bdf658c3bfc2d96d3c8b02cfc1c94c20 ""
@@ -217,10 +217,10 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1760202485.31356 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1760202510 8215871 f0f0006618747af10f559999e743f638 ""
-  "lab7.aux" 1797884840.21051 1074 09fa459bd0e24392a85dcb92a8403035 "pdflatex"
-  "lab7.nav" 1797884840.211 577 7696821e56b92efe3315bddc75d4dab9 "pdflatex"
-  "lab7.out" 1797884839.90017 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "lab7.tex" 1797884839.95534 1909 7aadb9559392271691836b19249adf78 ""
+  "lab7.aux" 1797975366.19163 1074 09fa459bd0e24392a85dcb92a8403035 "pdflatex"
+  "lab7.nav" 1797975366.19217 577 7696821e56b92efe3315bddc75d4dab9 "pdflatex"
+  "lab7.out" 1797975365.8856 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "lab7.tex" 1797975364.69311 1909 7aadb9559392271691836b19249adf78 ""
   (generated)
   "lab7.aux"
   "lab7.log"

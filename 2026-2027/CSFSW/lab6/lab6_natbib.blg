@@ -1,0 +1,50 @@
+This is BibTeX, Version 0.99e
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: lab6_natbib.aux
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+The style file: plainnat.bst
+Reallocating 'name_of_file' (item size: 1) to 11 items.
+Database file #1: learnlatex.bib
+Warning--I didn't find a database entry for "NoSuchKey"
+You've used 3 entries,
+            2773 wiz_defined-function locations,
+            610 strings with 5464 characters,
+and the built_in function-call counts, 1386 in all, are:
+= -- 112
+> -- 108
+< -- 1
++ -- 36
+- -- 33
+* -- 113
+:= -- 232
+add.period$ -- 10
+call.type$ -- 3
+change.case$ -- 20
+chr.to.int$ -- 3
+cite$ -- 6
+duplicate$ -- 59
+empty$ -- 93
+format.name$ -- 38
+if$ -- 275
+int.to.chr$ -- 1
+int.to.str$ -- 1
+missing$ -- 3
+newline$ -- 24
+num.names$ -- 12
+pop$ -- 39
+preamble$ -- 1
+purify$ -- 17
+quote$ -- 0
+skip$ -- 50
+stack$ -- 0
+substring$ -- 6
+swap$ -- 3
+text.length$ -- 0
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 33
+warning$ -- 0
+while$ -- 9
+width$ -- 0
+write$ -- 45
+(There was 1 warning)
